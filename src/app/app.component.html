@@ -1,0 +1,18 @@
+<h2>ViewChild & ViewChildren demo:</h2>
+<p>Parent components template stars</p>
+<p></p>
+<child>
+  <!-- Single projected element -->
+  <div #singleItem>This div will be styled via ContentChild</div>
+  <br />
+  <!-- Multiple projected elements -->
+  <ul>
+    <li #multipleItems>List Item 1</li>
+    <li #multipleItems>List Item 2</li>
+    <li #multipleItems>List Item 3</li>
+  </ul>
+
+  <!-- Button to demonstrate interaction from parent -->
+  <button (click)="sayHello()">Click Me</button>
+</child>
+<p>Parent components template ends</p>
